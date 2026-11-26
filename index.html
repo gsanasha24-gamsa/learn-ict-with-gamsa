@@ -1,0 +1,380 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn ICT with Gamsa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            🎓 Learn ICT <span>with Gamsa</span>
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#courses">Courses</a>
+            <a href="#contact">Contact</a>
+            <a href="#" class="login">Login</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Learn ICT with Gamsa</h1>
+
+            <h2>Learn. Practise. Achieve.</h2>
+
+            <p>
+                Your journey to becoming an ICT expert
+                starts here!
+            </p>
+
+            <a href="#courses" class="btn">
+                Explore Classes
+            </a>
+        </div>
+    </section>
+
+    <section class="courses" id="courses">
+
+        <h2>Explore Your Classes</h2>
+
+        <div class="course-container">
+
+            <div class="course-card">
+                <h3>Grades 3 - 5</h3>
+                <p>Build Your ICT Basics</p>
+                <button onclick="selectGrade(3)">
+                    Explore
+                </button>
+            </div>
+
+            <div class="course-card">
+                <h3>Grades 6 - 9</h3>
+                <p>Develop Your ICT Skills</p>
+                <button onclick="selectGrade(6)">
+                    Explore
+                </button>
+            </div>
+
+            <div class="course-card">
+                <h3>Grades 10 - 11</h3>
+                <p>Achieve ICT Excellence</p>
+                <button onclick="selectGrade(10)">
+                    Explore
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="features">
+        <h2>What You Can Learn</h2>
+
+        <div class="feature-container">
+            <div>🎥 Online Lessons</div>
+            <div>📚 Study Notes</div>
+            <div>📝 Online Quizzes</div>
+            <div>📊 Learning Progress</div>
+        </div>
+    </section>
+
+<section class="medium-section">
+
+    <h2>Choose Your Learning Medium</h2>
+
+    <p>Select your preferred language</p>
+
+    <div class="medium-container">
+
+        <div class="medium-card english">
+            <h3>🇬🇧 English Medium</h3>
+            <p>Learn ICT in English</p>
+            <button onclick="selectMedium('English')">
+                Continue
+            </button>
+        </div>
+
+        <div class="medium-card tamil">
+            <h3>🇱🇰 தமிழ் மூலம்</h3>
+            <p>தமிழில் ICT கற்கலாம்</p>
+            <button onclick="selectMedium('Tamil')">
+                தொடர்க
+            </button>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="grade-section" id="gradeSection" style="display: none;">
+
+    <h2>Choose Your Grade</h2>
+    <p>Select your school grade to explore ICT lessons.</p>
+
+    <div class="grade-container">
+
+        <button onclick="selectGrade(3)">Grade 3</button>
+        <button onclick="selectGrade(4)">Grade 4</button>
+        <button onclick="selectGrade(5)">Grade 5</button>
+        <button onclick="selectGrade(6)">Grade 6</button>
+        <button onclick="selectGrade(7)">Grade 7</button>
+        <button onclick="selectGrade(8)">Grade 8</button>
+        <button onclick="selectGrade(9)">Grade 9</button>
+        <button onclick="selectGrade(10)">Grade 10</button>
+        <button onclick="selectGrade(11)">Grade 11</button>
+
+    </div>
+
+</section>
+
+<section class="dashboard" id="studentDashboard"
+         style="display: none;">
+
+    <h2 id="dashboardTitle">My ICT Classroom</h2>
+    <p id="dashboardSubtitle">Welcome to your learning space!</p><button onclick="backToGrades()">Back to Grades</button>
+
+    <div class="dashboard-container">
+
+        <div class="dashboard-card">
+            <h3>🎥 Video Lessons</h3>
+            <p>Watch your ICT lessons.</p>
+            <button>View Lessons</button>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>📚 Study Notes</h3>
+            <p>Read and download ICT notes.</p>
+            <button>View Notes</button>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>📝 Online Quizzes</h3>
+            <p>Test your ICT knowledge.</p>
+            <button>Start Quiz</button>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>📄 Worksheets</h3>
+            <p>Practise with worksheets.</p>
+            <button>View Worksheets</button>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>📅 Class Schedule</h3>
+            <p>Check your class timetable.</p>
+            <button>View Schedule</button>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>📊 My Progress</h3>
+            <p>Track your learning progress.</p>
+            <button>View Progress</button>
+        </div>
+
+    </div>
+
+</section>
+
+
+    <footer id="contact">
+        <p>© 2026 Learn ICT with Gamsa</p>
+        <p>Learn. Practise. Achieve.</p>
+    </footer>
+
+<!-- Student Registration Page -->
+<section id="registerPage" class="page">
+
+    <h2>Student Registration</h2>
+    <p>Create your account to start learning ICT!</p>
+
+    <form id="registerForm">
+
+        <label>Full Name</label>
+        <input type="text" id="fullName"
+        placeholder="Enter your full name" required>
+
+        <label>Email Address</label>
+        <input type="email" id="email"
+        placeholder="Enter your email" required>
+
+        <label>Password</label>
+        <input type="password" id="password"
+        placeholder="Create a password" required>
+
+        <label>Confirm Password</label>
+        <input type="password" id="confirmPassword"
+        placeholder="Confirm your password" required>
+
+        <label>Select Your Grade</label>
+        <select id="studentGrade" required>
+            <option value="">Choose Grade</option>
+            <option>Grade 3</option>
+            <option>Grade 4</option>
+            <option>Grade 5</option>
+            <option>Grade 6</option>
+            <option>Grade 7</option>
+            <option>Grade 8</option>
+            <option>Grade 9</option>
+            <option>Grade 10</option>
+            <option>Grade 11</option>
+        </select>
+
+        <label>Select Your Medium</label>
+        <select id="studentMedium" required>
+            <option value="">Choose Medium</option>
+            <option>English</option>
+            <option>Tamil</option>
+        </select>
+<p>
+        <button type="submit">Create Account</button></p>
+
+    </form>
+
+    <button type="button" onclick="backToGrades()">
+        Back
+    </button>
+
+</section>
+
+<!-- Student Dashboard -->
+
+<section id="dashboardPage" class="page">
+
+    <h1>Welcome, Student!</h1>
+
+    <p>Continue your ICT learning journey.</p>
+
+    <div class="dashboard-container">
+
+        <div class="dashboard-card">
+            <h2>📚 ICT Lessons</h2>
+            <p>Learn ICT topics.</p>
+            <button onclick="openLessons()">Explore Lessons</button>
+        </div>
+
+        <div class="dashboard-card">
+            <h2>📄 Study Notes</h2>
+            <p>Read ICT study notes.</p>
+            <button onclick="openNotes()">View Notes</button>
+        </div>
+
+        <div class="dashboard-card">
+            <h2>📝 MCQ Quizzes</h2>
+            <p>Test your knowledge.</p>
+            <button onclick="openQuizzes()">Start Quiz</button>
+        </div>
+
+        <div class="dashboard-card">
+            <h2>📊 My Progress</h2>
+            <p>Track your learning.</p>
+            <button onclick="openProgress()">View Progress</button>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ICT Lessons Page -->
+
+<section id="lessonsPage" class="page">
+
+    <h1>📚 ICT Lessons</h1>
+    <p>Choose a topic and start learning!</p>
+
+    <div class="lesson-container">
+
+        <div class="lesson-card">
+            <h3>01. Introduction to ICT</h3>
+            <p>Learn the basics of Information and Communication Technology.</p>
+            <button onclick="startLesson('Introduction to ICT')">
+                Start Learning
+            </button>
+        </div>
+
+        <div class="lesson-card">
+            <h3>02. Computer Hardware</h3>
+            <p>Understand computer components and their functions.</p>
+            <button onclick="startLesson('Computer Hardware')">
+                Start Learning
+            </button>
+        </div>
+
+        <div class="lesson-card">
+            <h3>03. Computer Software</h3>
+            <p>Learn about system software and application software.</p>
+            <button onclick="startLesson('Computer Software')">
+                Start Learning
+            </button>
+        </div>
+
+        <div class="lesson-card">
+            <h3>04. Number Systems</h3>
+            <p>Explore binary, decimal, octal and hexadecimal numbers.</p>
+            <button onclick="startLesson('Number Systems')">
+                Start Learning
+            </button>
+        </div>
+
+    </div>
+
+    <button onclick="backToDashboard()">Back to Dashboard</button>
+
+</section>
+
+<!-- Individual Lesson Content Page -->
+
+<section id="lessonContentPage" class="page">
+
+    <h1 id="lessonTitle">Introduction to ICT</h1>
+
+    <h2>What is ICT?</h2>
+
+    <p>
+        ICT stands for Information and Communication Technology.
+        It refers to technologies used to create, store,
+        process and communicate information.
+    </p>
+
+    <h2>Importance of ICT</h2>
+
+    <ul>
+        <li>Communication</li>
+        <li>Education</li>
+        <li>Business</li>
+        <li>Healthcare</li>
+        <li>Entertainment</li>
+    </ul>
+
+    <h2>Examples of ICT</h2>
+
+    <ul>
+        <li>Computers</li>
+        <li>Smartphones</li>
+        <li>Internet</li>
+        <li>Email</li>
+    </ul>
+
+    <button onclick="backToLessons()">
+        Back to Lessons
+    </button>
+
+</section>
+<script src="script.js"></script>
+    <script src="script.js"></script>
+
+
+
+       
+
+    
+
+
+</body>
+</html>
